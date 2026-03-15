@@ -1,0 +1,23 @@
+{
+  "className": "Script",
+  "properties": {
+    "Attributes": {},
+    "Disabled": {
+      "Bool": false
+    },
+    "RunContext": {
+      "Enum": 0
+    },
+    "Sandboxed": {
+      "Bool": false
+    },
+    "ScriptGuid": "{BC041B6D-1370-48CE-B8F9-5F848490AF25}",
+    "SourceAssetId": {
+      "Int64": -1
+    },
+    "Tags": {
+      "Tags": []
+    }
+  },
+  "ignoreUnknownInstances": true
+}
