@@ -133,7 +133,6 @@ function dataStores.init()
 		end
 
 		vnDebug.print(`Save data loaded!`)
-		print(playerData)
 
 		playerDataEntries[player] = playerData
 	end
@@ -156,8 +155,6 @@ function dataStores.init()
 		
 		-- Attempt to save data up to three times
 		vnDebug.print(`{player.Name} is disconnecting. Saving their data...`)
-		
-		print(playerDataEntries[player])
 		
 		retryPcall(3, function()
 			local encodedPlayerData = HttpService:JSONEncode(playerDataEntries[player])

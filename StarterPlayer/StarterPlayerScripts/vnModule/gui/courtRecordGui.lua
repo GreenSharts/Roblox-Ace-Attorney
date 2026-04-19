@@ -75,8 +75,6 @@ function courtRecordGui.init()
 
 	presentButton.Activated:Connect(function()
 		if selectedEvidenceId then
-			print("GUI: Presenting " .. selectedEvidenceId)
-
 			-- 1. Find the Mailbox
 			local signalFolder = ReplicatedStorage:FindFirstChild("EvidenceSignals")
 

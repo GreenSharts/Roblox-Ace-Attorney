@@ -262,7 +262,6 @@ function outro()
 	local choice = vnm.promptChoice({choices = {"Yes", "No"}})
 	if choice == 1 then
 		local clickConnection = workspace.SecretNPC.ClickDetector.MouseClick:Connect(function()
-			print("NPC clicked")
 			vnm.dialog({subject = "Joe", dialog = "Hi."})
 			vnm.hideDialogBox()
 		end)
